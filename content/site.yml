@@ -1,0 +1,104 @@
+# เนื้อหาหน้าแรกทั้งหมด (ยกเว้น case study ที่อยู่ใน work/*.md และ section เพิ่มเติมใน sections/*.md)
+# แก้ไฟล์นี้บน GitHub แล้ว commit → Vercel ขึ้นให้เองใน ~1 นาที
+
+name_th: วรเมธ ปทุมสูติ
+name_en: Vorameth Patummasut
+eyebrow: Web Developer · Bangkok · เปิดรับงานประจำ
+lead: ผมทำระบบที่คนหน้างานใช้จริงทุกวัน
+sub: ตั้งแต่ฟอร์ม สิทธิ์ผู้ใช้ ไปจนถึงรายงาน PDF ทั้งระบบสารสนเทศโรงพยาบาล ระบบงานองค์กร และแพลตฟอร์ม low-code ที่สร้างขึ้นเอง
+sub_en: "Web developer building the systems front-line staff use every day: hospital information systems, organisation back-offices and my own low-code platform."
+
+buttons:
+  - { label: ดูผลงาน, href: "#work", primary: true }
+  - { label: เรซูเม่ (PDF), href: /resume.pdf, icon: download }
+  - { label: GitHub, href: https://github.com/VoramethP }
+  - { label: LinkedIn, href: https://www.linkedin.com/in/vorameth-patummasut-a9954733a/ }
+
+stats:
+  - { value: "2,400+", label: contributions บน GitHub ใน 1 ปี }
+  - { value: ที่ 1, label: AIoT InnoWorks 2024 (Advantech) }
+  - { value: "5", label: บทบาทการเงินที่ระบบ OPD รองรับ }
+
+nav:
+  - { href: "#work", label: ผลงาน }
+  - { href: "#process", label: วิธีทำงาน, hideMobile: true }
+  - { href: "#skills", label: ทักษะ, hideMobile: true }
+  - { href: "#timeline", label: ประวัติ }
+  - { href: "#contact", label: ติดต่อ }
+
+# ลำดับ section บนหน้า  ลบ/สลับได้  "sections" = ไฟล์ใน sections/*.md ทั้งหมดที่ไม่ใช่ draft
+order: [work, projects, process, skills, timeline, sections, contact]
+
+work:
+  eyebrow: Selected work
+  title: ผลงานเด่น
+  sub: Three systems, each told as problem → what I built → how.
+
+projects:
+  eyebrow: Open source
+  title: โปรเจกต์อื่นบน GitHub
+  items:
+    - name: api-vault
+      desc: คลัง API สาธารณะที่ค้นเป็นภาษาไทยได้ และที่เก็บ API key แบบเข้ารหัส
+      stack: [Nuxt 4, Supabase, Drizzle]
+      links:
+        - { label: GitHub, href: https://github.com/VoramethP/api-vault }
+        - { label: Demo, href: https://api-vault-two.vercel.app }
+    - name: kidney-stone-detector
+      desc: หานิ่วในไตจากภาพฟิล์มด้วยโมเดล YOLOv8 ที่เทรนเอง ลองได้ในเบราว์เซอร์
+      stack: [Python, YOLOv8, JavaScript]
+      links:
+        - { label: GitHub, href: https://github.com/VoramethP/kidney-stone-detector }
+        - { label: Demo, href: https://voramethp.github.io/kidney-stone-detector/ }
+    - name: dlt-plate-watcher
+      desc: เฝ้าตารางเปิดจองเลขทะเบียนรถของกรมการขนส่งทางบก แล้วแจ้งเข้า Discord (แจ้งอย่างเดียว ไม่จองแทน)
+      stack: [TypeScript, PostgreSQL, Vercel]
+      links:
+        - { label: GitHub, href: https://github.com/VoramethP/dlt-plate-watcher }
+
+process:
+  eyebrow: How I work
+  title: วิธีทำงาน
+  sub: สี่ขั้นที่ใช้กับทุกระบบ ตั้งแต่โมดูลโรงพยาบาลจนถึงงานบน Fastwork
+  steps:
+    - { title: คุยที่หน้างาน, text: นั่งข้างคนที่จะใช้ระบบ ดูว่าเขาทำงานจริงอย่างไร ไม่ใช่รับสเปกมาเขียน }
+    - { title: Prototype ให้กดก่อน, text: ปัญหาที่เจอตอนกด prototype ถูกกว่าปัญหาที่เจอหลังสร้างเสร็จมาก }
+    - { title: สร้างเป็นรอบ, text: ส่งให้ลองเป็นช่วง ๆ และบันทึกการตัดสินใจทุกข้อไว้ให้ย้อนดูได้ }
+    - { title: ขึ้นระบบแบบมีเช็กลิสต์, text: ตรวจความพร้อมอัตโนมัติ มีสคริปต์ย้อนกลับ ทดสอบบนหน้าจอจริง และกันข้อมูลคนไข้ไม่ให้หลุดเข้า source control }
+
+skills:
+  eyebrow: Stack
+  title: ทักษะ
+  groups:
+    - { name: FRONTEND, items: Vue 3 · Nuxt 4 · TypeScript / JavaScript · Tailwind CSS · Nuxt UI · Element Plus · React / Next.js }
+    - { name: BACKEND & DATA, items: Node.js (Express, Fastify) · Python (FastAPI) · PostgreSQL · Supabase · Drizzle · MongoDB · Zod · Vitest }
+    - { name: DOMAIN, items: HIS / EMR · การเงินโรงพยาบาล (แคชเชียร์ เบิกจ่าย ICD-10) · ERP · เก็บความต้องการกับผู้ใช้หน้างาน · วิเคราะห์ TOR }
+    - { name: TOOLS, items: Git / GitHub · Docker · Vercel · Figma · Power BI · Claude Code / MCP }
+
+timeline:
+  eyebrow: Background
+  title: ประวัติ
+  rows:
+    - { when: 2026 – ปัจจุบัน, what: Web Developer, where: บริษัทซอฟต์แวร์ด้านระบบโรงพยาบาล, text: ประจำหน้างานที่โรงพยาบาลเด็กระดับชาติแห่งหนึ่งในกรุงเทพฯ ดูแลระบบการเงินผู้ป่วยนอก ก่อนหน้านั้นธนาคารเลือด เวชระเบียน และ ERP }
+    - { when: 2025 – ปัจจุบัน, what: ผู้ช่วยสอน C · Python · Networking, where: UTCC และ มจพ., text: แล็บของนักศึกษาปี 1 กว่า 100 คน และเวิร์กช็อป STEM สำหรับนักเรียนมัธยม }
+    - { when: พ.ค. – ต.ค. 2025, what: System Developer Intern (HRIS), where: CardX, text: ดูแลและพัฒนาระบบ HR ของพนักงาน 500+ คน เขียนสคริปต์ Python ลดงานข้อมูลที่ทำด้วยมือ }
+    - { when: 2022 – 2026, what: วท.บ. สารสนเทศเพื่อเศรษฐกิจดิจิทัล, where: มจพ. (KMUTNB), text: GPA 3.36 · รองประธานสโมสรนักศึกษาคณะ 2023 – 2024 }
+  awards:
+    - 🏆 ชนะเลิศ AIoT InnoWorks 2024 (Advantech)
+    - KMUTNB Diamond 2025
+    - Google Data Analytics Certificate
+    - "ภาษาอังกฤษ: Intermediate (B1)"
+
+contact:
+  eyebrow: Contact
+  title: คุยกันได้เลยครับ
+  text: เปิดรับงานประจำสาย web / ระบบสารสนเทศโรงพยาบาลในกรุงเทพฯ และรับทำระบบงานองค์กรผ่าน Fastwork ตอบอีเมลภายใน 1 วัน
+  email: woramet.t2@gmail.com
+  links:
+    - { label: GitHub, small: github.com/VoramethP, href: https://github.com/VoramethP }
+    - { label: LinkedIn, small: vorameth-patummasut, href: https://www.linkedin.com/in/vorameth-patummasut-a9954733a/ }
+    - { label: Fastwork, small: fastwork.com/user/vorameth, href: https://fastwork.com/user/vorameth }
+
+footer:
+  left: © 2026 Vorameth Patummasut · Bangkok
+  right: สร้างด้วย Nuxt 4 บน Vercel
