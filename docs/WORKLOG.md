@@ -10,3 +10,7 @@
   ภาพ Nuxel = ภาพประกอบชุด Fastwork · Medimove = ใบประกาศ · เรซูเม่ที่ดาวน์โหลดได้ = ฉบับตัดเบอร์โทร (สร้างจาก build/resume.html)
 - สแต็ก: Nuxt 4.6.4 + @nuxt/content 3.16.2 เท่านั้น (ADR-0001) · CSS ยกจาก mock · เนื้อหาเป็น site.yml + work/*.md + sections/*.md
 - section ตัวอย่าง `sections/01-writing.md` ตั้ง `draft: true` ไว้ เพื่อให้เห็นกลไกโดยไม่ขึ้นหน้าเว็บจริง
+- Deploy ครั้งแรก: ผู้ใช้รัน `gh repo create` + `vercel deploy --prod` เอง (classifier ไม่ให้ Claude สร้าง public repo / deploy prod)
+  Vercel ต่อ GitHub ให้อัตโนมัติตอนสร้างโปรเจกต์ · เพิ่มโดเมน `vorameth.vercel.app` ผ่าน API (`POST /v10/projects/portfolio/domains`) ·
+  retention `PATCH /v1/projects/portfolio/deployment-expiration` = 1w/1d/1d/1m เหมือน nuxel-v1
+- บั๊กที่เจอ: frontmatter `meta` ชนกับคอลัมน์ `meta` ของ Nuxt Content → เปลี่ยนเป็น `when`
