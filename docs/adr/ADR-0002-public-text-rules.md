@@ -25,6 +25,9 @@
 
 ```bash
 grep -rniE "softmax|qsnich|sirikit|initcraft|sdform|170/200|1,715|go-live|65-536" content public README.md
+pdftotext public/resume.pdf - | grep -niE "softmax|qsnich|sirikit|initcraft|sdform|170/200|170 of 200|1,715|go-live|65-536"
 ```
 
-ต้องว่างเปล่าก่อน commit ทุกครั้ง
+ต้องว่างเปล่าก่อน commit ทุกครั้ง · บรรทัดแรกอ่านข้อความใน PDF ไม่ได้ (ถูกบีบอัด) จึงต้องมีบรรทัดที่สอง (แก้ 11 Dec 2026)
+
+`public/resume.pdf` สร้างด้วย `build/build_public_resume.py` ในโฟลเดอร์ Application Docs เท่านั้น — ไม่คัดจากเรซูเม่ฉบับส่งตรง

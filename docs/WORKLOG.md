@@ -14,3 +14,11 @@
   Vercel ต่อ GitHub ให้อัตโนมัติตอนสร้างโปรเจกต์ · เพิ่มโดเมน `vorameth.vercel.app` ผ่าน API (`POST /v10/projects/portfolio/domains`) ·
   retention `PATCH /v1/projects/portfolio/deployment-expiration` = 1w/1d/1d/1m เหมือน nuxel-v1
 - บั๊กที่เจอ: frontmatter `meta` ชนกับคอลัมน์ `meta` ของ Nuxt Content → เปลี่ยนเป็น `when`
+
+## 2026-12-11 — เรซูเม่ฉบับสาธารณะ
+
+- พบว่า `public/resume.pdf` ที่ขึ้นตั้งแต่ 4 Nov เป็นเรซูเม่ฉบับส่งตรงที่ตัดเบอร์โทรออกอย่างเดียว ยังมีชื่อนายจ้าง ชื่อโรงพยาบาล
+  ตัวเลขจากสัญญา และสถานะการใช้งานจริงของระบบ — ผิด ADR-0002 ข้อ 1, 2, 4 · คำสั่ง grep ในวิธีตรวจอ่านข้อความใน PDF ไม่ได้ จึงผ่านมาตลอด
+- แทนด้วยฉบับที่สร้างจาก `build/build_public_resume.py` (Application Docs): แทนชื่อตามกฎ ตัดตัวเลขสัญญาและสถานะ แล้วตรวจข้อความใน PDF
+  ที่ได้ด้วย `pdftotext` ก่อนเขียนไฟล์ · เนื้อหาตรงกับเรซูเม่รอบ Dec 2026 (ผู้ใช้ sign-off 11 Dec)
+- ADR-0002 วิธีตรวจ: เพิ่มบรรทัด `pdftotext public/resume.pdf` · ไฟล์เก่ายังอยู่ใน git history ของ repo (ยังไม่ได้ลบ)
