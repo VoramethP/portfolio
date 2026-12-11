@@ -22,3 +22,9 @@
 - แทนด้วยฉบับที่สร้างจาก `build/build_public_resume.py` (Application Docs): แทนชื่อตามกฎ ตัดตัวเลขสัญญาและสถานะ แล้วตรวจข้อความใน PDF
   ที่ได้ด้วย `pdftotext` ก่อนเขียนไฟล์ · เนื้อหาตรงกับเรซูเม่รอบ Dec 2026 (ผู้ใช้ sign-off 11 Dec)
 - ADR-0002 วิธีตรวจ: เพิ่มบรรทัด `pdftotext public/resume.pdf` · ไฟล์เก่ายังอยู่ใน git history ของ repo (ยังไม่ได้ลบ)
+
+## 2026-12-11 — ล้างเรซูเม่ฉบับเก่าออกจาก git history
+
+- ผู้ใช้สั่งลบ: `git filter-repo --blob-callback` แทน blob ของ `public/resume.pdf` ฉบับเก่าด้วยฉบับสาธารณะในทุก commit แล้ว
+  `push --force-with-lease` · commit ใหม่ `aae5a2e` · `2a8bbdd` · `b5f2dce` (เดิม `633261a` · `7b45513` · `aaee8f1`) · ในเครื่องไม่เหลือ blob เก่า
+- GitHub ยังเปิด commit เดิมได้ถ้ารู้ SHA (ถูกแคชไว้) — ต้องให้เจ้าของ repo ขอ GitHub Support ล้าง · deployment เก่าบน Vercel หมดตาม retention
